@@ -9,6 +9,7 @@ interface Props {
     date: string;
     time: string;
 }
+
 const EventCard = ({slug , title , image , location , date , time} : Props) => {
     return (
         <Link href={`/events/${slug}`} id="event-card">
@@ -28,6 +29,7 @@ const EventCard = ({slug , title , image , location , date , time} : Props) => {
                     <p>{time}</p>
                 </div>
             </div>
+        {/*  zXHwI5O0lBwLQEug  */}
         </Link>
     )
 }
